@@ -13,6 +13,7 @@ Regularly updated as I practice and learn new concepts.
 | [0049-group-anagrams](https://github.com/vrusha-patel/LeetCode/tree/master/0049-group-anagrams) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vrusha-patel/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/vrusha-patel/LeetCode/tree/master/0217-contains-duplicate) |
+| [0238-product-of-array-except-self](https://github.com/vrusha-patel/LeetCode/tree/master/0238-product-of-array-except-self) |
 ## Hash Table
 |  |
 | ------- |
@@ -35,4 +36,8 @@ Regularly updated as I practice and learn new concepts.
 |  |
 | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/vrusha-patel/LeetCode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Prefix Sum
+|  |
+| ------- |
+| [0238-product-of-array-except-self](https://github.com/vrusha-patel/LeetCode/tree/master/0238-product-of-array-except-self) |
 <!---LeetCode Topics End-->
